@@ -1,0 +1,134 @@
+name: mk_flutter
+description: "mk.js (Mortal Kombat clone) ported to Flutter."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/arenas/0/
+    - assets/images/arenas/1/
+    - assets/images/fighters/kano/left/attractive-stand-up/
+    - assets/images/fighters/kano/left/backward-jump/
+    - assets/images/fighters/kano/left/backward-jump-kick/
+    - assets/images/fighters/kano/left/backward-jump-punch/
+    - assets/images/fighters/kano/left/blocking/
+    - assets/images/fighters/kano/left/endure/
+    - assets/images/fighters/kano/left/fall/
+    - assets/images/fighters/kano/left/forward-jump/
+    - assets/images/fighters/kano/left/forward-jump-kick/
+    - assets/images/fighters/kano/left/forward-jump-punch/
+    - assets/images/fighters/kano/left/high-kick/
+    - assets/images/fighters/kano/left/high-punch/
+    - assets/images/fighters/kano/left/jumping/
+    - assets/images/fighters/kano/left/knock-down/
+    - assets/images/fighters/kano/left/low-kick/
+    - assets/images/fighters/kano/left/low-punch/
+    - assets/images/fighters/kano/left/spin-kick/
+    - assets/images/fighters/kano/left/squat-endure/
+    - assets/images/fighters/kano/left/squat-high-kick/
+    - assets/images/fighters/kano/left/squat-low-kick/
+    - assets/images/fighters/kano/left/squat-low-punch/
+    - assets/images/fighters/kano/left/squating/
+    - assets/images/fighters/kano/left/stand/
+    - assets/images/fighters/kano/left/stand-up/
+    - assets/images/fighters/kano/left/uppercut/
+    - assets/images/fighters/kano/left/walking/
+    - assets/images/fighters/kano/left/walking-backward/
+    - assets/images/fighters/kano/left/win/
+    - assets/images/fighters/kano/right/attractive-stand-up/
+    - assets/images/fighters/kano/right/backward-jump/
+    - assets/images/fighters/kano/right/backward-jump-kick/
+    - assets/images/fighters/kano/right/backward-jump-punch/
+    - assets/images/fighters/kano/right/blocking/
+    - assets/images/fighters/kano/right/endure/
+    - assets/images/fighters/kano/right/fall/
+    - assets/images/fighters/kano/right/forward-jump/
+    - assets/images/fighters/kano/right/forward-jump-kick/
+    - assets/images/fighters/kano/right/forward-jump-punch/
+    - assets/images/fighters/kano/right/high-kick/
+    - assets/images/fighters/kano/right/high-punch/
+    - assets/images/fighters/kano/right/jumping/
+    - assets/images/fighters/kano/right/knock-down/
+    - assets/images/fighters/kano/right/low-kick/
+    - assets/images/fighters/kano/right/low-punch/
+    - assets/images/fighters/kano/right/spin-kick/
+    - assets/images/fighters/kano/right/squat-endure/
+    - assets/images/fighters/kano/right/squat-high-kick/
+    - assets/images/fighters/kano/right/squat-low-kick/
+    - assets/images/fighters/kano/right/squat-low-punch/
+    - assets/images/fighters/kano/right/squating/
+    - assets/images/fighters/kano/right/stand/
+    - assets/images/fighters/kano/right/stand-up/
+    - assets/images/fighters/kano/right/uppercut/
+    - assets/images/fighters/kano/right/walking/
+    - assets/images/fighters/kano/right/walking-backward/
+    - assets/images/fighters/kano/right/win/
+    - assets/images/fighters/subzero/left/attractive-stand-up/
+    - assets/images/fighters/subzero/left/backward-jump/
+    - assets/images/fighters/subzero/left/backward-jump-kick/
+    - assets/images/fighters/subzero/left/backward-jump-punch/
+    - assets/images/fighters/subzero/left/blocking/
+    - assets/images/fighters/subzero/left/endure/
+    - assets/images/fighters/subzero/left/fall/
+    - assets/images/fighters/subzero/left/forward-jump/
+    - assets/images/fighters/subzero/left/forward-jump-kick/
+    - assets/images/fighters/subzero/left/forward-jump-punch/
+    - assets/images/fighters/subzero/left/high-kick/
+    - assets/images/fighters/subzero/left/high-punch/
+    - assets/images/fighters/subzero/left/jumping/
+    - assets/images/fighters/subzero/left/knock-down/
+    - assets/images/fighters/subzero/left/low-kick/
+    - assets/images/fighters/subzero/left/low-punch/
+    - assets/images/fighters/subzero/left/spin-kick/
+    - assets/images/fighters/subzero/left/squat-endure/
+    - assets/images/fighters/subzero/left/squat-high-kick/
+    - assets/images/fighters/subzero/left/squat-low-kick/
+    - assets/images/fighters/subzero/left/squat-low-punch/
+    - assets/images/fighters/subzero/left/squating/
+    - assets/images/fighters/subzero/left/stand/
+    - assets/images/fighters/subzero/left/stand-up/
+    - assets/images/fighters/subzero/left/uppercut/
+    - assets/images/fighters/subzero/left/walking/
+    - assets/images/fighters/subzero/left/walking-backward/
+    - assets/images/fighters/subzero/left/win/
+    - assets/images/fighters/subzero/right/attractive-stand-up/
+    - assets/images/fighters/subzero/right/backward-jump/
+    - assets/images/fighters/subzero/right/backward-jump-kick/
+    - assets/images/fighters/subzero/right/backward-jump-punch/
+    - assets/images/fighters/subzero/right/blocking/
+    - assets/images/fighters/subzero/right/endure/
+    - assets/images/fighters/subzero/right/fall/
+    - assets/images/fighters/subzero/right/forward-jump/
+    - assets/images/fighters/subzero/right/forward-jump-kick/
+    - assets/images/fighters/subzero/right/forward-jump-punch/
+    - assets/images/fighters/subzero/right/high-kick/
+    - assets/images/fighters/subzero/right/high-punch/
+    - assets/images/fighters/subzero/right/jumping/
+    - assets/images/fighters/subzero/right/knock-down/
+    - assets/images/fighters/subzero/right/low-kick/
+    - assets/images/fighters/subzero/right/low-punch/
+    - assets/images/fighters/subzero/right/spin-kick/
+    - assets/images/fighters/subzero/right/squat-endure/
+    - assets/images/fighters/subzero/right/squat-high-kick/
+    - assets/images/fighters/subzero/right/squat-low-kick/
+    - assets/images/fighters/subzero/right/squat-low-punch/
+    - assets/images/fighters/subzero/right/squating/
+    - assets/images/fighters/subzero/right/stand/
+    - assets/images/fighters/subzero/right/stand-up/
+    - assets/images/fighters/subzero/right/uppercut/
+    - assets/images/fighters/subzero/right/walking/
+    - assets/images/fighters/subzero/right/walking-backward/
+    - assets/images/fighters/subzero/right/win/
